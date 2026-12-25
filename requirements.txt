@@ -1,0 +1,6 @@
+flask
+gunicorn
+yt-dlp
+edge-tts
+youtube-transcript-api
+deep-translator
