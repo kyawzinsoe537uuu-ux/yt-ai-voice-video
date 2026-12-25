@@ -23,28 +23,28 @@ FFMPEG_BIN = shutil.which("ffmpeg") or "ffmpeg"
 # ယောက်ျားလေး ၁၀ မျိုး + မိန်းကလေး ၁၀ မျိုး = စုစုပေါင်း အသံ ၂၀ မျိုး
 VOICES_20 = [
     # Male Voices (1 - 10)
-    {"id": "m1", "gender": "Male", "label": "Male 01 - Myanmar Thiha (Calm)", "voice": "my-MM-ThihaNeural", "rate": "+0%", "pitch": "+0Hz"},
-    {"id": "m2", "gender": "Male", "label": "Male 02 - Myanmar Thiha (Deep)", "voice": "my-MM-ThihaNeural", "rate": "-8%", "pitch": "-15Hz"},
-    {"id": "m3", "gender": "Male", "label": "Male 03 - Myanmar Thiha (Fast Story)", "voice": "my-MM-ThihaNeural", "rate": "+12%", "pitch": "+5Hz"},
-    {"id": "m4", "gender": "Male", "label": "Male 04 - English Christopher (Clear)", "voice": "en-US-ChristopherNeural", "rate": "+0%", "pitch": "+0Hz"},
-    {"id": "m5", "gender": "Male", "label": "Male 05 - English Guy (Narrator)", "voice": "en-US-GuyNeural", "rate": "-4%", "pitch": "-6Hz"},
-    {"id": "m6", "gender": "Male", "label": "Male 06 - English Eric (Warm)", "voice": "en-US-EricNeural", "rate": "+0%", "pitch": "+2Hz"},
-    {"id": "m7", "gender": "Male", "label": "Male 07 - English Ryan UK (Smooth)", "voice": "en-GB-RyanNeural", "rate": "+0%", "pitch": "+0Hz"},
-    {"id": "m8", "gender": "Male", "label": "Male 08 - English Thomas UK (Deep)", "voice": "en-GB-ThomasNeural", "rate": "-6%", "pitch": "-10Hz"},
-    {"id": "m9", "gender": "Male", "label": "Male 09 - English Liam CA (Energetic)", "voice": "en-CA-LiamNeural", "rate": "+8%", "pitch": "+6Hz"},
-    {"id": "m10", "gender": "Male", "label": "Male 10 - English William AU (Natural)", "voice": "en-AU-WilliamNeural", "rate": "+0%", "pitch": "-3Hz"},
+    {"id": "m1", "gender": "Male", "label": "Male 01 - Myanmar Thiha (Calm / သီဟ - ငြိမ်)", "sample_my": "မင်္ဂလာပါ၊ ကျွန်တော်က သီဟပါ။ ဒီအသံက ငြိမ်ငြိမ်သက်သက် ဖတ်ပြဖို့ အသင့်တော်ဆုံးပါ။", "sample_en": "Hello, I am Thiha. This is a calm male voice sample for your video.", "voice": "my-MM-ThihaNeural", "rate": "+0%", "pitch": "+0Hz"},
+    {"id": "m2", "gender": "Male", "label": "Male 02 - Myanmar Thiha (Deep / သီဟ - အသံနက်)", "sample_my": "မင်္ဂလာပါ၊ သီဟ အသံနက်ပုံစံကို စမ်းသပ်နားထောင်နေတာပါ။", "sample_en": "Hello, testing the deep male voice option.", "voice": "my-MM-ThihaNeural", "rate": "-8%", "pitch": "-15Hz"},
+    {"id": "m3", "gender": "Male", "label": "Male 03 - Myanmar Thiha (Fast Story / သီဟ - မြန်)", "sample_my": "မင်္ဂလာပါ၊ သီဟ အသံသွက်သွက် ပုံစံကို နားထောင်ကြည့်ပါ။", "sample_en": "Hello, testing the fast storytelling male voice.", "voice": "my-MM-ThihaNeural", "rate": "+12%", "pitch": "+5Hz"},
+    {"id": "m4", "gender": "Male", "label": "Male 04 - English Christopher (Clear)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Christopher အင်္ဂလိပ် ယောက်ျားလေးအသံ နမူနာပါ။", "sample_en": "Hi there, I am Christopher. Here is a clear voice sample.", "voice": "en-US-ChristopherNeural", "rate": "+0%", "pitch": "+0Hz"},
+    {"id": "m5", "gender": "Male", "label": "Male 05 - English Guy (Narrator)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Guy အင်္ဂလိပ် Narrator အသံ နမူနာပါ။", "sample_en": "Hello, I am Guy. This voice works well for video narrations.", "voice": "en-US-GuyNeural", "rate": "-4%", "pitch": "-6Hz"},
+    {"id": "m6", "gender": "Male", "label": "Male 06 - English Eric (Warm)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Eric အင်္ဂလိပ် ယောက်ျားလေးအသံ နမူနာပါ။", "sample_en": "Hello, I am Eric. Here is a warm male voice preview.", "voice": "en-US-EricNeural", "rate": "+0%", "pitch": "+2Hz"},
+    {"id": "m7", "gender": "Male", "label": "Male 07 - English Ryan UK (Smooth)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Ryan UK ယောက်ျားလေးအသံ နမူနာပါ။", "sample_en": "Hello, I am Ryan from the UK. Smooth voice sample ready.", "voice": "en-GB-RyanNeural", "rate": "+0%", "pitch": "+0Hz"},
+    {"id": "m8", "gender": "Male", "label": "Male 08 - English Thomas UK (Deep)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Thomas UK အသံနက် နမူနာပါ။", "sample_en": "Hello, I am Thomas. Deep UK narrator voice sample.", "voice": "en-GB-ThomasNeural", "rate": "-6%", "pitch": "-10Hz"},
+    {"id": "m9", "gender": "Male", "label": "Male 09 - English Liam CA (Energetic)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Liam CA တက်ကြွတဲ့အသံ နမူနာပါ။", "sample_en": "Hey there, I am Liam. Energetic voice sample for shorts.", "voice": "en-CA-LiamNeural", "rate": "+8%", "pitch": "+6Hz"},
+    {"id": "m10", "gender": "Male", "label": "Male 10 - English William AU (Natural)", "sample_my": "မင်္ဂလာပါ၊ ဒါက William AU သဘာဝကျတဲ့အသံ နမူနာပါ။", "sample_en": "G'day, I am William. Natural Australian male voice sample.", "voice": "en-AU-WilliamNeural", "rate": "+0%", "pitch": "-3Hz"},
 
     # Female Voices (11 - 20)
-    {"id": "f1", "gender": "Female", "label": "Female 01 - Myanmar Nilar (Soft)", "voice": "my-MM-NilarNeural", "rate": "+0%", "pitch": "+0Hz"},
-    {"id": "f2", "gender": "Female", "label": "Female 02 - Myanmar Nilar (Sweet High)", "voice": "my-MM-NilarNeural", "rate": "+5%", "pitch": "+12Hz"},
-    {"id": "f3", "gender": "Female", "label": "Female 03 - Myanmar Nilar (Slow Story)", "voice": "my-MM-NilarNeural", "rate": "-10%", "pitch": "-4Hz"},
-    {"id": "f4", "gender": "Female", "label": "Female 04 - English Jenny (Friendly)", "voice": "en-US-JennyNeural", "rate": "+0%", "pitch": "+0Hz"},
-    {"id": "f5", "gender": "Female", "label": "Female 05 - English Aria (Expressive)", "voice": "en-US-AriaNeural", "rate": "+4%", "pitch": "+5Hz"},
-    {"id": "f6", "gender": "Female", "label": "Female 06 - English Michelle (Calm)", "voice": "en-US-MichelleNeural", "rate": "-3%", "pitch": "+0Hz"},
-    {"id": "f7", "gender": "Female", "label": "Female 07 - English Ana (Young)", "voice": "en-US-AnaNeural", "rate": "+6%", "pitch": "+10Hz"},
-    {"id": "f8", "gender": "Female", "label": "Female 08 - English Sonia UK (Clear)", "voice": "en-GB-SoniaNeural", "rate": "+0%", "pitch": "+0Hz"},
-    {"id": "f9", "gender": "Female", "label": "Female 09 - English Maisie UK (Bright)", "voice": "en-GB-MaisieNeural", "rate": "+7%", "pitch": "+8Hz"},
-    {"id": "f10", "gender": "Female", "label": "Female 10 - English Natasha AU (Smooth)", "voice": "en-AU-NatashaNeural", "rate": "+0%", "pitch": "+2Hz"},
+    {"id": "f1", "gender": "Female", "label": "Female 01 - Myanmar Nilar (Soft / နီလာ - ညင်သာ)", "sample_my": "မင်္ဂလာပါ၊ ကျွန်မက နီလာပါ။ ဒီအသံက ညင်ညင်သာသာ ဖတ်ပြဖို့ အသင့်တော်ဆုံးပါ။", "sample_en": "Hello, I am Nilar. This is a soft female voice sample.", "voice": "my-MM-NilarNeural", "rate": "+0%", "pitch": "+0Hz"},
+    {"id": "f2", "gender": "Female", "label": "Female 02 - Myanmar Nilar (Sweet High / နီလာ - ကြည်လင်)", "sample_my": "မင်္ဂလာပါ၊ နီလာ အသံကြည်ကြည်လင်လင်လေးကို နားထောင်ကြည့်ပါ။", "sample_en": "Hello, testing a brighter female voice sample.", "voice": "my-MM-NilarNeural", "rate": "+5%", "pitch": "+12Hz"},
+    {"id": "f3", "gender": "Female", "label": "Female 03 - Myanmar Nilar (Slow Story / နီလာ - နှေး)", "sample_my": "မင်္ဂလာပါ၊ နီလာ အသံအေးအေးလေးကို နားထောင်ကြည့်ပါ။", "sample_en": "Hello, testing a slower storytelling female voice.", "voice": "my-MM-NilarNeural", "rate": "-10%", "pitch": "-4Hz"},
+    {"id": "f4", "gender": "Female", "label": "Female 04 - English Jenny (Friendly)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Jenny အင်္ဂလိပ် မိန်းကလေးအသံ နမူနာပါ။", "sample_en": "Hi, I am Jenny. Here is a friendly female voice sample.", "voice": "en-US-JennyNeural", "rate": "+0%", "pitch": "+0Hz"},
+    {"id": "f5", "gender": "Female", "label": "Female 05 - English Aria (Expressive)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Aria အင်္ဂလိပ် မိန်းကလေးအသံ နမူနာပါ။", "sample_en": "Hello, I am Aria. Expressive voice sample ready.", "voice": "en-US-AriaNeural", "rate": "+4%", "pitch": "+5Hz"},
+    {"id": "f6", "gender": "Female", "label": "Female 06 - English Michelle (Calm)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Michelle အင်္ဂလိပ် အသံငြိမ် နမူနာပါ။", "sample_en": "Hello, I am Michelle. Calm female voice sample.", "voice": "en-US-MichelleNeural", "rate": "-3%", "pitch": "+0Hz"},
+    {"id": "f7", "gender": "Female", "label": "Female 07 - English Ana (Young)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Ana အင်္ဂလိပ် အသံငယ် နမူနာပါ။", "sample_en": "Hi there, I am Ana. Young voice sample for videos.", "voice": "en-US-AnaNeural", "rate": "+6%", "pitch": "+10Hz"},
+    {"id": "f8", "gender": "Female", "label": "Female 08 - English Sonia UK (Clear)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Sonia UK မိန်းကလေးအသံ နမူနာပါ။", "sample_en": "Hello, I am Sonia from the UK. Clear voice sample.", "voice": "en-GB-SoniaNeural", "rate": "+0%", "pitch": "+0Hz"},
+    {"id": "f9", "gender": "Female", "label": "Female 09 - English Maisie UK (Bright)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Maisie UK အသံကြည် နမူနာပါ။", "sample_en": "Hello, I am Maisie. Bright UK female voice sample.", "voice": "en-GB-MaisieNeural", "rate": "+7%", "pitch": "+8Hz"},
+    {"id": "f10", "gender": "Female", "label": "Female 10 - English Natasha AU (Smooth)", "sample_my": "မင်္ဂလာပါ၊ ဒါက Natasha AU မိန်းကလေးအသံ နမူနာပါ။", "sample_en": "Hello, I am Natasha. Smooth Australian voice sample.", "voice": "en-AU-NatashaNeural", "rate": "+0%", "pitch": "+2Hz"},
 ]
 
 VOICE_MAP = {v["id"]: v for v in VOICES_20}
@@ -224,6 +224,32 @@ def index():
     return render_template("index.html", voices=VOICES_20)
 
 
+@app.route("/preview-voice", methods=["POST"])
+def preview_voice():
+    cleanup_old_files()
+    data = request.get_json(silent=True) or request.form
+    voice_id = (data.get("voice_id") or "m1").strip()
+    custom_sample = (data.get("sample_text") or "").strip()
+    voice_cfg = VOICE_MAP.get(voice_id, VOICES_20[0])
+
+    sample_text = custom_sample or (
+        voice_cfg["sample_my"] if voice_cfg["voice"].startswith("my-") else voice_cfg["sample_en"]
+    )
+    preview_name = f"preview_{voice_cfg['id']}_{uuid.uuid4().hex[:6]}.mp3"
+    preview_path = os.path.join(WORK_DIR, preview_name)
+
+    try:
+        asyncio.run(generate_tts_unlimited_async(sample_text[:400], voice_cfg, preview_path))
+        return jsonify({
+            "ok": True,
+            "voice_label": voice_cfg["label"],
+            "sample_text": sample_text[:400],
+            "audio_url": f"/download/{preview_name}",
+        })
+    except Exception as e:
+        return jsonify({"ok": False, "error": str(e)}), 500
+
+
 @app.route("/process", methods=["POST"])
 def process():
     cleanup_old_files()
@@ -232,6 +258,7 @@ def process():
     voice_id = (data.get("voice_id") or "m1").strip()
     target_lang = (data.get("target_lang") or "my").strip()
     bg_vol = float(data.get("bg_vol") or 0.05)
+    custom_script = (data.get("custom_script") or "").strip()
 
     if not yt_url:
         return jsonify({"ok": False, "error": "YouTube Link ထည့်ပေးပါ။"}), 400
@@ -248,11 +275,13 @@ def process():
     final_video = os.path.join(WORK_DIR, out_filename)
 
     try:
-        raw_text = get_transcript_text(video_id)
-        if not raw_text:
-            return jsonify({"ok": False, "error": "ဒီ Video မှာ ဖတ်ပြစရာ Subtitle/စာသား မတွေ့ပါ။"}), 400
-
-        final_script = translate_unlimited(raw_text, target_lang) or raw_text
+        if custom_script:
+            final_script = translate_unlimited(custom_script, target_lang) if target_lang != "none" else custom_script
+        else:
+            raw_text = get_transcript_text(video_id)
+            if not raw_text:
+                return jsonify({"ok": False, "error": "ဒီ Video မှာ ဖတ်ပြစရာ Subtitle/စာသား မတွေ့ပါ။"}), 400
+            final_script = translate_unlimited(raw_text, target_lang) or raw_text
 
         download_video(yt_url, raw_video)
         asyncio.run(generate_tts_unlimited_async(final_script, voice_cfg, tts_audio))
@@ -266,7 +295,8 @@ def process():
         return jsonify({
             "ok": True,
             "voice_used": voice_cfg["label"],
-            "script_preview": final_script[:400] + ("..." if len(final_script) > 400 else ""),
+            "script_preview": final_script[:500] + ("..." if len(final_script) > 500 else ""),
+            "full_script": final_script,
             "download_url": f"/download/{out_filename}",
         })
     except Exception as e:
